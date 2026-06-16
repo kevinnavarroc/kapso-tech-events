@@ -1,0 +1,80 @@
+[
+  {
+    "id": "lima-ai-builders-jun",
+    "title": "Lima AI Builders Night",
+    "description": "Founder and developer meetup focused on applied AI demos and agent tooling.",
+    "city": "Lima",
+    "country": "Peru",
+    "venue": "Miraflores",
+    "format": "in_person",
+    "date": "2026-06-24T19:00:00-05:00",
+    "tags": ["ai", "agents", "founders", "startup"],
+    "sourceName": "Luma",
+    "sourceUrl": "https://luma.com/"
+  },
+  {
+    "id": "gdg-lima-cloud-june",
+    "title": "GDG Lima Cloud and Firebase Meetup",
+    "description": "Talks and networking for Android, Firebase, and cloud developers.",
+    "city": "Lima",
+    "country": "Peru",
+    "venue": "San Isidro",
+    "format": "in_person",
+    "date": "2026-06-27T10:00:00-05:00",
+    "tags": ["google", "android", "firebase", "cloud"],
+    "sourceName": "Google Developer Groups",
+    "sourceUrl": "https://gdg.community.dev/"
+  },
+  {
+    "id": "peru-js-community-july",
+    "title": "PeruJS Frontend Night",
+    "description": "Community meetup for frontend, React, performance, and design systems.",
+    "city": "Lima",
+    "country": "Peru",
+    "venue": "Barranco",
+    "format": "in_person",
+    "date": "2026-07-03T19:30:00-05:00",
+    "tags": ["javascript", "frontend", "react", "web"],
+    "sourceName": "Meetup",
+    "sourceUrl": "https://www.meetup.com/"
+  },
+  {
+    "id": "latam-devops-remote",
+    "title": "LatAm DevOps Office Hours",
+    "description": "Remote community session on platform engineering, containers, and SRE practices.",
+    "city": "Remote",
+    "country": "Global",
+    "venue": "Online",
+    "format": "remote",
+    "date": "2026-06-20T18:00:00-05:00",
+    "tags": ["devops", "sre", "cloud", "platform"],
+    "sourceName": "Eventbrite",
+    "sourceUrl": "https://www.eventbrite.com/"
+  },
+  {
+    "id": "latam-data-ml-remote",
+    "title": "LatAm Data and ML Meetup",
+    "description": "Online talks on machine learning systems, analytics, and data engineering.",
+    "city": "Remote",
+    "country": "Global",
+    "venue": "Online",
+    "format": "remote",
+    "date": "2026-06-29T18:30:00-05:00",
+    "tags": ["ai", "ml", "data", "python"],
+    "sourceName": "Luma",
+    "sourceUrl": "https://luma.com/"
+  },
+  {
+    "id": "arequipa-python-meetup",
+    "title": "Arequipa Python Community",
+    "description": "Local Python talks with backend, automation, and beginner-friendly networking.",
+    "city": "Arequipa",
+    "country": "Peru",
+    "venue": "Cercado",
+    "format": "in_person",
+    "date": "2026-06-26T18:30:00-05:00",
+    "tags": ["python", "backend", "community"],
+    "sourceName": "Meetup",
+    "sourceUrl": "https://www.meetup.com/"
+  }
+]
